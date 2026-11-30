@@ -3,90 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mandala-dev</title>
+    <title>Public repositories | mandala-dev</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap');
-        
+
         body {
-            font-family: 'Courier Prime', 'Courier New', monospace;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
             margin: 0;
-            background-color: #000000;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #000;
             color: #00ff00;
+            font-family: 'Courier Prime', 'Courier New', monospace;
+            line-height: 1.5;
         }
-        .container {
-            text-align: center;
-            background: #000000;
-            padding: 2rem;
-            border: 2px solid #00ff00;
-            box-shadow: none;
-            max-width: 80ch;
+        main {
+            box-sizing: border-box;
+            width: min(72ch, calc(100% - 2rem));
+            margin: 2rem 0;
+            border: 2px solid currentColor;
+            padding: clamp(1rem, 4vw, 2.5rem);
+            overflow-wrap: anywhere;
         }
-        h1, h2, h3 {
-            color: #00ff00;
-            text-shadow: 0 0 5px #00ff00;
+        header {
+            padding-bottom: 1rem;
+            border-bottom: 1px dashed currentColor;
         }
         h1 {
-            font-size: 2rem;
-            margin-bottom: 1rem;
+            margin: .25rem 0 0;
+            font-size: clamp(1.5rem, 5vw, 2rem);
+            line-height: 1.2;
+            text-shadow: 0 0 5px #00ff00;
         }
-        h2 {
-            font-size: 1.2rem;
-            margin: 1rem 0;
-        }
-        h3 {
-            font-size: 1rem;
-            margin: 1rem 0;
-        }
-        p {
-            color: #00ff00;
-            font-size: 1rem;
-            line-height: 1.4;
-        }
-        a {
-            color: #ffff00;
-            text-decoration: underline;
-        }
-        a:hover {
-            color: #ffffff;
-            background-color: #ffff00;
-            text-decoration: none;
-        }
-        .game-link {
+        h1::after {
+            content: '';
             display: inline-block;
-            padding: 10px 20px;
-            background-color: #000000;
-            color: #00ff00;
-            text-decoration: none;
-            border: 2px solid #00ff00;
-            font-size: 18px;
-            margin-top: 20px;
-            transition: all 0.3s;
-            text-transform: uppercase;
+            width: .5em;
+            height: .8em;
+            margin-left: .3em;
+            background: currentColor;
         }
-        .game-link:hover {
-            background-color: #00ff00;
-            color: #000000;
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 1.5rem 0 0;
         }
-        .cursor {
-            animation: blink 1s infinite;
-        }
-        @keyframes blink {
-            0%, 50% { opacity: 1; }
-            51%, 100% { opacity: 0; }
-        }
+        li + li { margin-top: 1.25rem; }
+        a { color: #ffff00; font-weight: bold; }
+        a:hover, a:focus-visible { color: #000; background: #ffff00; }
+        p { margin: .15rem 0 0; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Welcome to mandala-dev</h1>
-        <h2>This is a Web log of my agentic a.k.a. vibe-coding experience with Claude</h2>
-        <h3>Links:</h3>
-        <p>The repo of the game <a href="https://github.com/mandala-dev/game">on GitHub</a></p>
-        <a href="game/" class="game-link">Play the game</a>
-    </div>
+    <main>
+        <header>
+            <div>mandala-dev@github:~$</div>
+            <h1>Public repositories</h1>
+        </header>
+        <ul>
+            <li>
+                <a href="https://github.com/mandala-dev/FastPad">FastPad</a>
+                <p>A lightweight Windows text editor for reviewing and updating files changed by coding agents.</p>
+            </li>
+            <li>
+                <a href="https://github.com/mandala-dev/mandala-dev.github.io">mandala-dev.github.io</a>
+                <p>The source for this terminal-style repository directory.</p>
+            </li>
+            <li>
+                <a href="https://github.com/mandala-dev/MonoGame3D">MonoGame3D</a>
+                <p>3D extensions and examples for the MonoGame framework.</p>
+            </li>
+            <li>
+                <a href="https://github.com/mandala-dev/state-machine-cat">state-machine-cat</a>
+                <p>Generate state diagrams from plain-text descriptions.</p>
+            </li>
+            <li>
+                <a href="https://github.com/mandala-dev/strict-state">strict-state</a>
+                <p>Visually edit and simulate state machines.</p>
+            </li>
+        </ul>
+    </main>
 </body>
 </html>
