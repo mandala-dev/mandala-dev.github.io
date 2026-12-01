@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FastPad &mdash; a lightweight C/C++ editor for Windows</title>
+  <meta name="description" content="Review Git changes in a native Windows editor. Walk through edits, reveal deleted lines, and preview C/C++ definitions with optional clangd support.">
+  <link rel="canonical" href="https://mandala-dev.github.io/fastpad/">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101413; color: #e7ece8; font: 1rem/1.6 'Courier Prime', 'Courier New', monospace; }
+    main { max-width: 77rem; margin: auto; padding: 1.5rem clamp(1rem, 5vw, 4rem) 3rem; }
+    a { color: #a7ebac; text-underline-offset: .22em; }
+    a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+    h1 { font-size: clamp(2.8rem, 8vw, 5rem); letter-spacing: -.07em; line-height: 1; margin: 2.4rem 0 .6rem; }
+    p { max-width: 74ch; }
+    .lead { font-size: clamp(1.05rem, 2vw, 1.45rem); margin: 0; }
+    .links { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; align-items: center; margin: 1.5rem 0; }
+    .download { background: #adeeaf; color: #101413; padding: .6rem 1rem; text-decoration: none; font-weight: bold; }
+    figure { margin: 2rem 0; }
+    img { display: block; width: 100%; height: auto; border: 1px solid #414a42; }
+    figcaption, footer { font-size: .92rem; color: #bdc9bf; }
+    figcaption { margin-top: .6rem; }
+    footer { padding-top: 1rem; border-top: 1px dashed #455348; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="../">&larr; mandala-dev</a></nav>
+    <h1>FastPad</h1>
+    <p class="lead">A lightweight, native Windows editor for C/C++ and Git review.</p>
+    <p>Open a checkout and see which files changed. Press F7 to move through edits, click a deletion marker to read the old lines, or press Alt+F12 to peek at a definition without leaving the diff.</p>
+    <div class="links">
+      <a class="download" href="https://github.com/mandala-dev/FastPad/releases/download/v1.3/FastPad-1.3-x64-Setup.exe">Download for Windows x64</a>
+      <a href="https://github.com/mandala-dev/FastPad/releases/latest">Portable ZIPs and other installers</a>
+      <a href="https://github.com/mandala-dev/FastPad">Source on GitHub</a>
+    </div>
+    <figure>
+      <img src="FastPad-review.gif" width="1160" height="680" alt="FastPad walks through a change in GitStatus.cpp, reveals a deleted conflict check, and previews the new IsConflict function.">
+      <figcaption>A 15-second review of FastPad&#8217;s own C++ source.</figcaption>
+    </figure>
+    <p>The editor works on its own. For C/C++ symbol lookup, select the optional clangd download in x64 Setup. F12 opens a definition and Shift+F12 lists references.</p>
+    <footer>FastPad builds on <a href="https://github.com/stefankueng/BowPad">BowPad</a> by Stefan K&uuml;ng and the BowPad contributors.</footer>
+  </main>
+</body>
+</html>
