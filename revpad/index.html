@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RevPad &mdash; a lightweight C/C++ editor for Windows</title>
-  <meta name="description" content="Review Git changes in a native Windows editor. Walk through edits, reveal deleted lines, and preview C/C++ definitions with optional clangd support.">
+  <title>RevPad &mdash; a lightweight C/C++ editor for Windows, Linux, and macOS</title>
+  <meta name="description" content="Review Git changes on Windows, Linux, and macOS. Walk through edits, reveal deleted lines, and preview C/C++ definitions with optional clangd support.">
   <link rel="canonical" href="https://mandala-dev.github.io/revpad/">
   <style>
     * { box-sizing: border-box; }
@@ -28,18 +28,20 @@
   <main>
     <nav><a href="../">&larr; mandala-dev</a></nav>
     <h1>RevPad</h1>
-    <p class="lead">Formerly FastPad. A lightweight, native Windows editor for C/C++ and Git review.</p>
-    <p>Open a checkout and see which files changed. Press F7 to move through edits, click a deletion marker to read the old lines, or press Alt+F12 to peek at a definition without leaving the diff.</p>
+    <p class="lead">RevPad, formerly FastPad, is a lightweight editor for C/C++ and Git review on Windows, Linux, and macOS.</p>
+    <p>Open a checkout and see which files changed. Step through edits, read deleted lines, and preview C/C++ definitions without leaving the diff.</p>
     <div class="links">
-      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.5/RevPad-1.5-x64-Setup.exe">Download v1.5 for Windows x64</a>
-      <a href="https://github.com/mandala-dev/RevPad/releases/latest">Portable ZIPs and other installers</a>
+      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-x64-Setup.exe">Download for Windows x64</a>
+      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-linux-x64.tar.gz">Download for Linux x64</a>
+      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-macos-arm64.zip">Download for Mac (Apple Silicon)</a>
+      <a href="https://github.com/mandala-dev/RevPad/releases/latest">All downloads and release notes</a>
       <a href="https://github.com/mandala-dev/RevPad">Source on GitHub</a>
     </div>
     <figure>
       <img src="RevPad-review.gif" width="1160" height="680" alt="RevPad walks through a change in GitStatus.cpp, reveals a deleted conflict check, previews the new IsConflict function, and follows GitStatus.h to see which files include it.">
       <figcaption>A 22-second review of RevPad&#8217;s own C++ source.</figcaption>
     </figure>
-    <p>To enable C/C++ symbol lookup, select the optional clangd download during x64 setup. F12 opens a definition and Shift+F12 lists references.</p>
+    <p>On Windows x64, select the optional clangd download during setup to enable C/C++ symbol lookup. F12 opens a definition and Shift+F12 lists references.</p>
     <footer>RevPad builds on <a href="https://github.com/stefankueng/BowPad">BowPad</a> by Stefan K&uuml;ng and the BowPad contributors.</footer>
   </main>
 </body>
