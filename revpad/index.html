@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RevPad &mdash; a lightweight C/C++ editor for Windows, Linux, and macOS</title>
-  <meta name="description" content="Review Git changes on Windows, Linux, and macOS. Walk through edits, reveal deleted lines, and preview C/C++ definitions with optional clangd support.">
+  <title>RevPad &mdash; a lightweight VS Code alternative for Git review</title>
+  <meta name="description" content="Review local Git changes in C, C++, Rust, and Go. Step through a patch, check findings on changed lines, and jump from a build error to its source.">
   <link rel="canonical" href="https://mandala-dev.github.io/revpad/">
   <style>
     * { box-sizing: border-box; }
@@ -28,12 +28,12 @@
   <main>
     <nav><a href="../">&larr; mandala-dev</a></nav>
     <h1>RevPad</h1>
-    <p class="lead">RevPad is a lightweight editor for C/C++ and Git review on Windows, Linux, and macOS.</p>
-    <p>Open a checkout and see which files changed. Step through edits, read deleted lines, and preview C/C++ definitions without leaving the diff.</p>
+    <p class="lead">A lightweight VS Code alternative for the moment someone asks you to review a patch.</p>
+    <p>Open a Git checkout and start with the changed files. Press <kbd>F9</kbd> to step through edits, click a deletion marker to see what was removed, and fix a line right there. The diff updates as you type.</p>
     <div class="links">
-      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-x64-Setup.exe">Download for Windows x64</a>
-      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-linux-x64.tar.gz">Download for Linux x64</a>
-      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-macos-arm64.zip">Download for Mac (Apple Silicon)</a>
+      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.8/RevPad-1.8-x64-Setup.exe">Download for Windows x64</a>
+      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.8/RevPad-1.8-linux-x64.tar.gz">Download for Linux x64</a>
+      <a class="download" href="https://github.com/mandala-dev/RevPad/releases/download/v1.7/RevPad-1.7-macos-arm64.zip">Mac preview (v1.7, Apple Silicon)</a>
       <a href="https://github.com/mandala-dev/RevPad/releases/latest">All downloads and release notes</a>
       <a href="https://github.com/mandala-dev/RevPad">Source on GitHub</a>
     </div>
@@ -41,6 +41,9 @@
       <img src="RevPad-review.gif" width="1160" height="680" alt="RevPad walks through a change in GitStatus.cpp, reveals a deleted conflict check, previews the new IsConflict function, and follows GitStatus.h to see which files include it.">
       <figcaption>A 22-second review of RevPad&#8217;s own C++ source.</figcaption>
     </figure>
+    <h2>Check the lines you changed</h2>
+    <p>If your VS Code review setup relies on several extensions, try the same patch in RevPad. Code Review brings Cppcheck findings for C and C++, Cargo Clippy warnings for Rust, and <code>go vet</code> diagnostics for Go into one list. In a Git workspace, it starts with findings on changed lines. Switch to the whole workspace when you want the broader picture.</p>
+    <p>Changed a C++ header? Press <kbd>F8</kbd> to see which files include it, directly or through other headers. Press <kbd>F7</kbd> to build the project, then double-click a diagnostic to jump to the line that needs fixing.</p>
     <p>On Windows x64, select the optional clangd download during setup to enable C/C++ symbol lookup. F12 opens a definition and Shift+F12 lists references.</p>
   </main>
 </body>
